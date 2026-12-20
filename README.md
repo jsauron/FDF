@@ -1,40 +1,48 @@
-## FDF
-  
-* *FDF is the first project of the graphic branch of School 42*
-* *It's a program that displays an interractive 3D map from a coordinate file*
+# FDF
 
-## Built With
+Wireframe 3D renderer written in **C** with **MiniLibX**: it reads a height map and draws it as an interactive 3D mesh.
+First project of the graphics branch at 42 School.
 
-C language
-MLX lib
+## Features
 
-## Return Value
- 
-* Display a 3D map
- 
-## Compiling
- 
-* Git clone https://github.com/jsauron/fdf.git
-* `make`
+- Parses `.fdf` height maps (with optional colors)
+- Wireframe rendering with projection matrices
+- Move, zoom and rotate the model in real time
+- Color mode toggle
+
+## Installation
+
+```sh
+git clone https://github.com/jsauron/FDF.git
+cd FDF
+make
+```
 
 ## Usage
 
-Run `./fdf [mapfile]`
+```sh
+./fdf map/42.fdf
+```
 
-## How to use it
+Around 25 sample maps are included in `map/` (`42.fdf`, `mars.fdf`, `pyramide.fdf`, `julia.fdf`…).
 
-* Move `^` `v` `<` `>`
-* Zoom `+` `-`
-* Rotation `x` `y` `z`
-* color `shift`
+## Controls
 
-## Exemples
+| Key | Action |
+|---|---|
+| Arrow keys | Move |
+| `+` / `-` | Zoom |
+| `x` `y` `z` | Rotate around each axis |
+| `Shift` | Change colors |
+
+## Screenshots
+
 ![42](https://i.imgur.com/l7J7jC6.png)
-![image 2](https://i.imgur.com/sJGdswk.png)
-![image 4](https://i.imgur.com/DSnF2AK.png)
-![image 5](https://i.imgur.com/2riyvyl.png)
-![image 6](https://i.imgur.com/9NiR1lX.png)
+![FDF 2](https://i.imgur.com/sJGdswk.png)
+![FDF 3](https://i.imgur.com/DSnF2AK.png)
+![FDF 4](https://i.imgur.com/2riyvyl.png)
+![FDF 5](https://i.imgur.com/9NiR1lX.png)
 
-## Author
+## License
 
-**©Jeanne Sauron**
+[MIT](LICENSE) · [Jeanne Sauron](https://github.com/jsauron)
