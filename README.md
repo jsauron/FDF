@@ -45,4 +45,6 @@ Around 25 sample maps are included in `map/` (`42.fdf`, `mars.fdf`, `pyramide.fd
 
 ## License
 
-[MIT](LICENSE) · [Jeanne Sauron](https://github.com/jsauron)
+[MIT](LICENSE)
+
+<p align="center"><a href="https://github.com/jsauron">Made with 🤍 by Jeanne Sauron</a></p>
